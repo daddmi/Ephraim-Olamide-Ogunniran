@@ -299,7 +299,12 @@ function HomePage() {
         </div>
         <div className="hero-visual reveal">
           <div className="portrait-frame">
-            <img src="/qw.jpeg" alt="Portrait of Olamide Ogunniran" />
+            <img
+              src="/images/olamide-portrait.webp"
+              alt="Portrait of Olamide Ogunniran"
+              decoding="async"
+              fetchPriority="high"
+            />
             <div className="portrait-caption">
               <span className="caption-mark">O.</span>
               <span><strong>Curious by nature.</strong><small>Developer in progress.</small></span>
@@ -365,7 +370,13 @@ function AboutPage() {
       <section className="section page-width about-page-content">
         <div className="about-grid">
           <div className="about-lead reveal">
-            <img className="about-portrait" src="/123.jpeg" alt="Olamide Ogunniran" />
+            <img
+              className="about-portrait"
+              src="/images/olamide-about.webp"
+              alt="Olamide Ogunniran"
+              loading="lazy"
+              decoding="async"
+            />
             <p>Thoughtful software starts with understanding the people who use it.</p>
           </div>
           <div className="about-copy reveal">
